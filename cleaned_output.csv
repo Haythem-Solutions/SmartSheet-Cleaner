@@ -1,0 +1,9 @@
+customer_id,full_name,email_address,phone_number,city,order_total
+101,Sarah Ahmed,sarah.ahmed@example.com,07700 900101,London,120.50
+102,James Wilson,james.wilson@example.com,07700 900102,Manchester,89.99
+103,Priya Patel,priya.patel@example.com,07700 900103,Birmingham,45.00
+104,Tom Evans,tom.evans@example.com,07700 900104,Leeds,210.00
+105,Chloe Martin,chloe.martin@example.com,07700 900105,,67.25
+106,Omar Khan,omar.khan@example.com,07700 900106,Bristol,150.00
+107,Sarah Ahmed,s.ahmed@example.com,07700 900107,Cardiff,35.75
+107,sarah ahmed,s.ahmed@example.com,07700 900107,Cardiff,35.75

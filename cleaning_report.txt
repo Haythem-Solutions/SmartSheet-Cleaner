@@ -1,0 +1,18 @@
+SMARTSHEET CLEANER REPORT
+=========================
+Rows before cleaning:     11
+Duplicate rows removed:   3
+Rows after cleaning:      8
+Cells with spaces fixed:  8
+Emails made lowercase:    5
+
+Columns renamed:
+  'Customer ID' -> 'customer_id'
+  ' Full Name ' -> 'full_name'
+  'EMAIL Address' -> 'email_address'
+  'Phone Number' -> 'phone_number'
+  'City ' -> 'city'
+  'Order Total' -> 'order_total'
+
+Missing values left in the cleaned file:
+  city: 1

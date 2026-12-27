@@ -1,0 +1,12 @@
+Customer ID, Full Name ,EMAIL Address,Phone Number,City ,Order Total
+101, Sarah Ahmed ,SARAH.AHMED@Example.com,07700 900101,London,120.50
+102,James Wilson,james.wilson@example.com,07700 900102, Manchester ,89.99
+103,Priya Patel,Priya.Patel@EXAMPLE.com ,07700 900103,Birmingham,45.00
+102,James Wilson,james.wilson@example.com,07700 900102, Manchester ,89.99
+104,  Tom Evans,tom.evans@example.com,07700 900104,Leeds,210.00
+105,Chloe Martin,CHLOE.MARTIN@EXAMPLE.COM,07700 900105,,67.25
+101,Sarah Ahmed,sarah.ahmed@example.com,07700 900101,London,120.50
+106,Omar Khan,omar.khan@example.com,07700 900106,Bristol ,150.00
+103,Priya Patel,Priya.Patel@EXAMPLE.com ,07700 900103,Birmingham,45.00
+107,Sarah Ahmed,s.ahmed@example.com,07700 900107,Cardiff,35.75
+107, sarah ahmed ,S.AHMED@example.com,07700 900107,Cardiff,35.75
