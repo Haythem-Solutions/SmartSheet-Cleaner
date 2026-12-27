@@ -43,6 +43,10 @@ Results for my sample file:
 | Cells with spaces fixed | 8 |
 | Emails made lowercase | 5 |
 
+This is what the tool prints when I run it:
+
+![SmartSheet Cleaner report showing 11 rows before cleaning, 3 duplicates removed and 8 rows after](screenshot.png)
+
 The full files are [input.csv](input.csv), [cleaned_output.csv](cleaned_output.csv) and [cleaning_report.txt](cleaning_report.txt).
 
 ## How to run it
